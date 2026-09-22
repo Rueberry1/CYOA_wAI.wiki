@@ -23,4 +23,4 @@ To run the project open your OS console and type this command:
 
 You may need to list the exact path, like so (replace with your path):
 
-`python3 /users/_your-username-here_/documents/ai_cyoa/ai_story_generation.py`
+`python3 /users/your-username-here/documents/ai_cyoa/ai_story_generation.py`
