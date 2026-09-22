@@ -6,7 +6,7 @@ Below are some ways you can edit the code to tweak things to your liking.
 
 To Edit the default settings, change the options in the dictionary `DEFAULT_SETTINGS` inside of `ai_story_generation_settings.py`. Below are what each setting does:
 
-* passage length -> Changes the max length of a passage the AI can send at once. Pick between one of the presets of `200_words`, `400_words`, `600_words`, `800_words`, `1000_words`, and `no_limit`. Default is **800_words**. See [Passage Length](www.google.com) below to change these values from the 5 presets.
+* passage length -> Changes the max length of a passage the AI can send at once. Pick between one of the presets of `200_words`, `400_words`, `600_words`, `800_words`, `1000_words`, and `no_limit`. Default is **800_words**. See [Passage Length](https://github.com/Rueberry1/CYOA_wAI/wiki/Customisation#changing-passage-lengths) below to change these values from the 5 presets.
 * temperature -> How creative the AI can be. Set a value between 0 and 1. The higher the number, the more creative the AI is, at the cost of predictability. Default is **0.7**
 * allow_forth_wall -> Whether or not the AI can break the forth wall and talk directly to the player. Can be set `True` or `False`. Default is **False**
 * single_location_only -> Forces the story to take place completely in one location. Can be set `True` or `False`. Default is **False**
