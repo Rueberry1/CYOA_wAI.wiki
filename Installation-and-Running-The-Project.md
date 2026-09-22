@@ -1,6 +1,6 @@
 # Installation
 
-To install the project, install all files listed in the latest release (make sure they are all in the same folder) or clone the repo with this command:
+To install the project, install all files listed in the [latest release](https://github.com/Rueberry1/CYOA_wAI/releases/) (make sure they are all in the same folder) or clone the repo with this command:
 
 ```
 git clone https://github.com/Rueberry1/CYOA_wAI.git
