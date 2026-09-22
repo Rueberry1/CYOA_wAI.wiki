@@ -23,17 +23,17 @@ _The settings below have not been extensively tested, and due to the nature of O
 
 To change the presets of the possible lengths of the passages, find the dictionaries in `ai_story_generation_settings.py` titled `PASSAGE_TOKEN_LIMITS` and `PASSAGE_INSTRUCTIONS`.
 
-`PASSAGE_TOKEN_LIMITS` is the physical amount of characters the AI can send before it gets cut off. As a general rule of thumb, keep this a little bit above the actual amount of words you want the AI to send so it can't get cut off. You can use [this](https://platform.openai.com/tokenizer) website to find out how many tokens equal how many words, roughly. If you are wondering why no_limit has a token limit it is to ensure that the AI still has a cut off incase it decides its needs to go on forever.
+`PASSAGE_TOKEN_LIMITS` is the physical amount of characters the AI can send before it gets cut off. As a general rule of thumb, keep this a little bit above the actual amount of words you want the AI to send so it can't get cut off. You can use [this](https://platform.openai.com/tokenizer) website to find out how many tokens equal how many words, roughly. If you are wondering why `no_limit` has a token limit it is to ensure that the AI still has a cut off incase it decides its needs to go on forever.
 
 `PASSAGE_INSTRUCTIONS` is what we tell the AI to inform it how many words it should be putting in each passage, at a maximum. This should be the actual number of words you want the AI to send.
 
 **Warning**
 
-Do not remove or change no_limit. It uses its own code, so does not work the same way as the other word limits, which can be changed freely
+Do not remove or change `no_limit`. It uses its own code, so does not work the same way as the other word limits, which can be changed freely
 
 ## AI Model
 
-To change the model of AI you are using, simply open `ai_story_generation_core.py` and find the section
+To change the model of AI you are using, simply open `ai_story_generation_core.py` and find this section:
 
 ```
     response = client.chat.completions.create(
@@ -44,7 +44,7 @@ To change the model of AI you are using, simply open `ai_story_generation_core.p
     )
 ```
 
-simply change the model inside the quotation marks ("gpt-4o-mini") and you are done!
+and simply change the model inside the quotation marks ("gpt-4o-mini") and you are done!
 
 **Warning**
 
