@@ -1,6 +1,11 @@
 # Installation
 
-To install the project, install all files listed in the latest release (make sure they are all in the same folder)
+To install the project, install all files listed in the latest release (make sure they are all in the same folder) or clone the repo with this command:
+
+```
+git clone https://github.com/Rueberry1/CYOA_wAI.git
+cd CYOA_wAI
+```
 
 Also ensure you have python 3.10 or higher and these imports installed if the project doesn't run at first (you can install imports with pip install _import-name_):
 
@@ -17,7 +22,7 @@ Also ensure you have python 3.10 or higher and these imports installed if the pr
 
 # Running the Code
 
-To run the project open your OS console and type this command:
+To run the project open your console and type this command:
 
 `python3 ai_story_generation.py`
 
