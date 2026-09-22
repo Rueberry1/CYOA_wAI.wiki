@@ -1,5 +1,6 @@
 Upcoming Ideas:
 
+* [x] Custom Choices
 * [ ] More settings
 * [ ] Proper Save/Load states
 * [ ] Inventory
@@ -12,4 +13,3 @@ Upcoming Ideas:
 * [ ] Map
 * [ ] AI director (directs the story AI, reminding it of key details)
 * [ ] ASCII Art
-* [x] Custom Choices
