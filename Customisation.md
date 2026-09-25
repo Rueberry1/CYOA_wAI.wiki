@@ -21,6 +21,7 @@ _The settings below have not been extensively tested, and due to the nature of O
 * violence_gore_level -> How much violence and gore the story is allowed to have. Can be set to `low`, `medium`, or `high`. Default is **low**
 * romance_focus -> Changes how much focus is put on romancing other characters in the story. Can be set to `off`, `low`, `medium`, or `high`. Default is **off**
 </details>
+
 ## Changing Passage Lengths
 
 To change the presets of the possible lengths of the passages, find the dictionaries in `ai_story_generation_settings.py` titled `PASSAGE_TOKEN_LIMITS` and `PASSAGE_INSTRUCTIONS`.
