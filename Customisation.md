@@ -1,4 +1,3 @@
-# Customisation
 
 Below are some ways you can edit the code to tweak things to your liking.
 
