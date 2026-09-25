@@ -2,7 +2,7 @@
 
 Below are some ways you can edit the code to tweak things to your liking.
 
-## <summary>Default Settings</summary>
+## <details><summary>Default Settings</summary>
 
 To Edit the default settings, change the options in the dictionary `DEFAULT_SETTINGS` inside of `ai_story_generation_settings.py`. Below are what each setting does:
 
@@ -18,7 +18,7 @@ _The settings below have not been extensively tested, and due to the nature of O
 * profanity_level -> How much Swearing the AI is allowed to use. Can be set to `none`, `mild`, or `allow`. Default is **none**
 * violence_gore_level -> How much violence and gore the story is allowed to have. Can be set to `low`, `medium`, or `high`. Default is **low**
 * romance_focus -> Changes how much focus is put on romancing other characters in the story. Can be set to `off`, `low`, `medium`, or `high`. Default is **off**
-
+</details>
 ## Changing Passage Lengths
 
 To change the presets of the possible lengths of the passages, find the dictionaries in `ai_story_generation_settings.py` titled `PASSAGE_TOKEN_LIMITS` and `PASSAGE_INSTRUCTIONS`.
