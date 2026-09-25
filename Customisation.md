@@ -1,4 +1,4 @@
-# Customisation
+# <summary>Customisation</summary>
 
 Below are some ways you can edit the code to tweak things to your liking.
 
@@ -49,3 +49,7 @@ and simply change the model inside the quotation marks ("gpt-4o-mini") and you a
 **Warning**
 
 Higher tier models will cost more per tokens, though still very little for a project of this scale, the rates are different. Check out all the models and their rates [here](https://developers.openai.com/api/docs/models)
+
+## Checkpoints
+
+Quite Simply open `ai_story_generation_core.py` and find the CHECKPOINTS dictionary near the top of the file. Change the checkpoints to anything you like, but note that these are universal across all genres, so try to keep them general
