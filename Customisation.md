@@ -1,8 +1,8 @@
-# <summary>Customisation</summary>
+# Customisation
 
 Below are some ways you can edit the code to tweak things to your liking.
 
-## Default Settings
+## <summary>Default Settings</summary>
 
 To Edit the default settings, change the options in the dictionary `DEFAULT_SETTINGS` inside of `ai_story_generation_settings.py`. Below are what each setting does:
 
