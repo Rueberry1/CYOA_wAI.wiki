@@ -63,5 +63,5 @@ Higher tier models will cost more per tokens, though still very little for a pro
 <details>
 <summary>Open</summary>
 
-Quite Simply open `ai_story_generation_core.py` and find the CHECKPOINTS dictionary near the top of the file. Change the checkpoints to anything you like, but note that these are universal across all genres, so try to keep them general
+Quite Simply open `ai_story_generation_core.py` and find the `CHECKPOINTS` dictionary near the top of the file. Change the checkpoints to anything you like, but note that these are universal across all genres, so try to keep them general
 </details>
