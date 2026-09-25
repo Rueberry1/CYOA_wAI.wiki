@@ -23,6 +23,8 @@ _The settings below have not been extensively tested, and due to the nature of O
 </details>
 
 ## Changing Passage Lengths
+<details>
+<summary>Open</summary>
 
 To change the presets of the possible lengths of the passages, find the dictionaries in `ai_story_generation_settings.py` titled `PASSAGE_TOKEN_LIMITS` and `PASSAGE_INSTRUCTIONS`.
 
@@ -33,8 +35,11 @@ To change the presets of the possible lengths of the passages, find the dictiona
 **Warning**
 
 Do not remove or change `no_limit`. It uses its own code, so does not work the same way as the other word limits, which can be changed freely
+</details>
 
 ## AI Model
+<details>
+<summary>Open</summary>
 
 To change the model of AI you are using, simply open `ai_story_generation_core.py` and find this section:
 
@@ -52,7 +57,11 @@ and simply change the model inside the quotation marks ("gpt-4o-mini") and you a
 **Warning**
 
 Higher tier models will cost more per tokens, though still very little for a project of this scale, the rates are different. Check out all the models and their rates [here](https://developers.openai.com/api/docs/models)
+</details>
 
 ## Checkpoints
+<details>
+<summary>Open</summary>
 
 Quite Simply open `ai_story_generation_core.py` and find the CHECKPOINTS dictionary near the top of the file. Change the checkpoints to anything you like, but note that these are universal across all genres, so try to keep them general
+</details>
